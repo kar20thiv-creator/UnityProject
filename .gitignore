@@ -74,4 +74,9 @@ crashlytics-build.properties
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
 
+# VS Code workspace settings (keep extensions.json if shared)
+.vscode/settings.json
 .vscode/
+
+# Newer Unity/MSBuild solution files
+*.slnx

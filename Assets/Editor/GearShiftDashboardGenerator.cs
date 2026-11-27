@@ -9,7 +9,7 @@ public class GearShiftDashboardGenerator
 {
     private static Transform canvasTransform;
 
-    [MenuItem("GearShift/Generate Dashboard")]
+//    [MenuItem("GearShift/Generate Dashboard")]
     public static void GenerateDashboard()
     {
         // Remove an older generated dashboard first.

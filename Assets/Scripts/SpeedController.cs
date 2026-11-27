@@ -22,27 +22,27 @@ public class SpeedController : MonoBehaviour
 
         speedText.text = speed.ToString("0") + " km/h";
 
-        if ((speed < 10))
+        if ((speed < 15))
         {
             gearText.text = "1";
             statusText.text = "1st gear";
         }
-        else if ((speed >= 10) && (speed < 20))
+        else if ((speed >= 15) && (speed < 30))
         {
             gearText.text = "2";
             statusText.text = "2nd gear";
         }
-        else if ((speed >= 20) && (speed < 30))
+        else if ((speed >= 30) && (speed < 40))
         {
             gearText.text = "3";
             statusText.text = "3rd gear";
         }
-        else if ((speed >= 30) && (speed <= 40))
+        else if ((speed >= 40) && (speed <= 55))
         {
             gearText.text = "4";
             statusText.text = "4th gear";
         }
-        else if ((speed >= 40) && (speed <= 50))
+        else if ((speed >= 55))
         {
             gearText.text = "5";
             statusText.text = "5th gear";

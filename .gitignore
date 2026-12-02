@@ -80,3 +80,7 @@ crashlytics-build.properties
 
 # Newer Unity/MSBuild solution files
 *.slnx
+
+# Meta XR Dev Agent - potentially sensitive local settings
+/Assets/Resources/DevAgentSettings.asset
+/Assets/Resources/DevAgentSettings.asset.meta

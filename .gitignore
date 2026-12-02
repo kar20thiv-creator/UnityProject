@@ -80,3 +80,6 @@ crashlytics-build.properties
 
 # Newer Unity/MSBuild solution files
 *.slnx
+
+#Securing Meta Dev access token
+DevAgentSettings.asset

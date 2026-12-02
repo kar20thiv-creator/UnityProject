@@ -12,7 +12,7 @@ public class DashboardCreator
     static Color white = new Color32(235, 245, 255, 255);
     static Color muted = new Color32(135, 165, 190, 255);
 
-    [MenuItem("GearShift/Build Stage 1 Dashboard")]
+//    [MenuItem("GearShift/Build Stage 1 Dashboard")]
     public static void BuildDashboard()
     {
         Canvas canvas = Object.FindFirstObjectByType<Canvas>();

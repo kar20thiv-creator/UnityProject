@@ -82,4 +82,4 @@ crashlytics-build.properties
 *.slnx
 
 #Securing Meta Dev access token
-DevAgentSettings.asset
+/Assets/Resources/DevAgentSettings.asset

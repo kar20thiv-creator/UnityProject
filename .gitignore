@@ -79,4 +79,7 @@ crashlytics-build.properties
 .vscode/
 
 # Newer Unity/MSBuild solution files
-*.slnxUnable to initialize device PRN
+*.slnx
+
+#Securing Meta Dev access token
+DevAgentSettings.asset

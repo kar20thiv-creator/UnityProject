@@ -80,3 +80,15 @@ crashlytics-build.properties
 
 # Newer Unity/MSBuild solution files
 *.slnx
+
+# Meta XR Dev Agent - potentially sensitive local settings
+/Assets/Resources/DevAgentSettings.asset
+/Assets/Resources/DevAgentSettings.asset.meta
+
+# Unity temporary scene recovery files
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+
+# Local XR troubleshooting files
+/0001-Fix-Meta-XR-Simulator-startup-crash-suspects.patch
+/Tools/XRCrashDiagnostics.ps1
